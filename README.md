@@ -51,35 +51,15 @@ Lately I've been exploring how <b>LLMs, RAG, and vector search</b> fit into real
 <!-- ───────────────────  TECH STACK  ─────────────────── -->
 
 <h2 align="center">
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" width="28" />
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" width="26" />
   &nbsp;My Toolkit
 </h2>
 
-<br>
-
 <div align="center">
 
-<h4>⚙️ &nbsp;Languages & Backend</h4>
-<img src="https://skillicons.dev/icons?i=cs,dotnet,nodejs,python,ts,js" />
+<img src="https://skillicons.dev/icons?i=cs,dotnet,nodejs,python,ts,js,angular,html,css,tailwind,postgres,mongodb,azure,docker,git,github,vscode,postman&perline=9" alt="Toolkit" />
 
-<br><br>
-
-<h4>🎨 &nbsp;Frontend</h4>
-<img src="https://skillicons.dev/icons?i=angular,html,css,tailwind" />
-
-<br><br>
-
-<h4>🗄️ &nbsp;Data & Cloud</h4>
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,azure,docker" />
-
-<br><br>
-
-<h4>🧰 &nbsp;Tools</h4>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
-
-<br><br>
-
-<h4>🤖 &nbsp;AI Stack</h4>
+<br>
 
 <img src="https://img.shields.io/badge/Azure_OpenAI-0B6E4F?style=flat-square&logo=microsoftazure&logoColor=white" />
 <img src="https://img.shields.io/badge/LLMs-145A32?style=flat-square" />
@@ -90,96 +70,43 @@ Lately I've been exploring how <b>LLMs, RAG, and vector search</b> fit into real
 
 </div>
 
-<br>
-
 <!-- ───────────────────  WHAT I DO  ─────────────────── -->
 
 <h2 align="center">
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="28" />
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="26" />
   &nbsp;What I Do
 </h2>
 
-<br>
-
-<table align="center" width="100%">
+<table align="center">
 <tr>
 <td width="50%" align="center" valign="top">
-
-<br>
-
-<img src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@latest/assets/72x72/1f30d.png" width="42" alt="Globe" />
-
-### Full-Stack Development
-
-<sub>End-to-end web apps from DB to UI</sub>
-
-<br>
-
-`ASP.NET Core` &nbsp; `Angular` &nbsp; `REST APIs`<br>
-`Auth` &nbsp; `Clean Architecture`
-
-<br>
-
+<img src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@latest/assets/72x72/1f30d.png" width="26" alt="Globe" /><br>
+<b>Full-Stack Development</b><br>
+<sub>End-to-end web apps from DB to UI</sub><br>
+<code>ASP.NET Core</code> <code>Angular</code> <code>REST APIs</code> <code>Auth</code> <code>Clean Architecture</code>
 </td>
 <td width="50%" align="center" valign="top">
-
-<br>
-
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Robot.png" width="42" />
-
-### AI Integration
-
-<sub>Practical AI inside real products</sub>
-
-<br>
-
-`LLMs` &nbsp; `RAG` &nbsp; `Chatbots`<br>
-`Embeddings` &nbsp; `Vector Search`
-
-<br>
-
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Robot.png" width="26" /><br>
+<b>AI Integration</b><br>
+<sub>Practical AI inside real products</sub><br>
+<code>LLMs</code> <code>RAG</code> <code>Chatbots</code> <code>Embeddings</code> <code>Vector Search</code>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center" valign="top">
-
-<br>
-
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Cloud.png" width="42" />
-
-### Cloud & Backend
-
-<sub>Ready to move past localhost</sub>
-
-<br>
-
-`Azure` &nbsp; `Docker` &nbsp; `CI/CD`<br>
-`Microservices` &nbsp; `Event-Driven`
-
-<br>
-
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Cloud.png" width="26" /><br>
+<b>Cloud &amp; Backend</b><br>
+<sub>Ready to move past localhost</sub><br>
+<code>Azure</code> <code>Docker</code> <code>CI/CD</code> <code>Microservices</code> <code>Event-Driven</code>
 </td>
 <td width="50%" align="center" valign="top">
-
-<br>
-
-<img src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@latest/assets/72x72/1f9e9.png" width="42" alt="Puzzle Piece" />
-
-### Problem Solving
-
-<sub>Complex → simple & maintainable</sub>
-
-<br>
-
-**Idea → Code → Deploy → Improve**
-
-<br>
-
+<img src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@latest/assets/72x72/1f9e9.png" width="26" alt="Puzzle Piece" /><br>
+<b>Problem Solving</b><br>
+<sub>Complex → simple &amp; maintainable</sub><br>
+<code>Idea → Code → Deploy → Improve</code>
 </td>
 </tr>
 </table>
-
-<br>
 
 <!-- ───────────────────  CONNECT  ─────────────────── -->
 
