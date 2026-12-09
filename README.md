@@ -1,21 +1,21 @@
 <!-- ═══════════════════════════════════════════════════════════ -->
 <!--                    JUGAL LOTWALA                            -->
-<!--              Software Developer · India                     -->
+<!--          Software Developer · India · Loki Edition          -->
 <!-- ═══════════════════════════════════════════════════════════ -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=JUGAL%20LOTWALA&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=42&desc=Software%20Developer%20%E2%80%A2%20Full-Stack%20%E2%80%A2%20AI%20Explorer&descAlignY=62&descSize=17" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:010a05,45:0b3d2e,100:1f8a4c&height=230&section=header&text=JUGAL%20LOTWALA&fontSize=60&fontColor=d4af37&animation=fadeIn&fontAlignY=40&desc=Software%20Developer%20%E2%80%A2%20Full-Stack%20%E2%80%A2%20AI%20Explorer&descColor=2ecc71&descAlignY=62&descSize=17" />
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3500&pause=1000&color=8AB4F8&center=true&vCenter=true&width=560&lines=%E2%9E%9C+Building+modern+web+applications;%E2%9E%9C+ASP.NET+Core+%7C+Angular+%7C+Azure;%E2%9E%9C+Exploring+LLMs%2C+RAG+%26+AI+agents;%E2%9E%9C+Turning+ideas+into+real+products" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3500&pause=1000&color=2ECC71&center=true&vCenter=true&width=560&lines=%E2%9E%9C+Burdened+with+glorious+code;%E2%9E%9C+ASP.NET+Core+%7C+Angular+%7C+Azure;%E2%9E%9C+Exploring+LLMs%2C+RAG+%26+AI+agents;%E2%9E%9C+Turning+ideas+into+real+products" />
 
 <br>
 
-<a href="https://linkedin.com/in/jugal-lotwala/"><img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>&nbsp;
-<a href="https://github.com/jugal-dev15"><img src="https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>&nbsp;
-<a href="mailto:jugallotwala@gmail.com"><img src="https://img.shields.io/badge/-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://linkedin.com/in/jugal-lotwala/"><img src="https://img.shields.io/badge/-LinkedIn-0B6E4F?style=for-the-badge&logo=linkedin&logoColor=white" /></a>&nbsp;
+<a href="https://github.com/jugal-dev15"><img src="https://img.shields.io/badge/-GitHub-0B3D2E?style=for-the-badge&logo=github&logoColor=2ecc71" /></a>&nbsp;
+<a href="mailto:jugallotwala@gmail.com"><img src="https://img.shields.io/badge/-Email-B8962E?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
 </div>
 
@@ -29,7 +29,7 @@
 </h2>
 
 <p align="center">
-  <em>Software Developer · India 🇮🇳 · Building things for the web</em>
+  <em>Software Developer · India 🇮🇳 · Building things for the web 🐍</em>
 </p>
 
 <br>
@@ -81,12 +81,12 @@ Lately I've been exploring how <b>LLMs, RAG, and vector search</b> fit into real
 
 <h4>🤖 &nbsp;AI Stack</h4>
 
-<img src="https://img.shields.io/badge/Azure_OpenAI-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" />
-<img src="https://img.shields.io/badge/LLMs-4B0082?style=flat-square" />
-<img src="https://img.shields.io/badge/RAG-8A2BE2?style=flat-square" />
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
-<img src="https://img.shields.io/badge/AI_Agents-FF6B6B?style=flat-square" />
-<img src="https://img.shields.io/badge/Vector_Search-2E8B57?style=flat-square" />
+<img src="https://img.shields.io/badge/Azure_OpenAI-0B6E4F?style=flat-square&logo=microsoftazure&logoColor=white" />
+<img src="https://img.shields.io/badge/LLMs-145A32?style=flat-square" />
+<img src="https://img.shields.io/badge/RAG-1E8449?style=flat-square" />
+<img src="https://img.shields.io/badge/LangChain-0B3D2E?style=flat-square&logo=langchain&logoColor=2ecc71" />
+<img src="https://img.shields.io/badge/AI_Agents-B8962E?style=flat-square" />
+<img src="https://img.shields.io/badge/Vector_Search-27AE60?style=flat-square" />
 
 </div>
 
@@ -197,6 +197,7 @@ Lately I've been exploring how <b>LLMs, RAG, and vector search</b> fit into real
 <br>
 
 ```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#0b3d2e','primaryTextColor':'#d4af37','primaryBorderColor':'#2ecc71','lineColor':'#2ecc71','secondaryColor':'#145a32','tertiaryColor':'#010a05','fontFamily':'monospace'}}}%%
 mindmap
   root((AI))
     LLMs
@@ -213,3 +214,10 @@ mindmap
       Document AI
       AI Assistants
       Automation
+```
+
+<br>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f8a4c,55:0b3d2e,100:010a05&height=140&section=footer" />
+</div>
