@@ -181,40 +181,29 @@ Lately I've been exploring how <b>LLMs, RAG, and vector search</b> fit into real
 
 <br>
 
-<!-- ───────────────────  AI CORNER  ─────────────────── -->
+<!-- ───────────────────  CONNECT  ─────────────────── -->
 
 <h2 align="center">
-  <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Brain/3D/brain_3d.png" width="28" />
-  &nbsp;AI Corner
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Handshake.png" width="28" />
+  &nbsp;Let's Connect
 </h2>
 
-<br>
+<p align="center">
+  <em>Got an idea, a bug, or a project? Let's talk.</em>
+</p>
 
 <div align="center">
-<em>I'm not an AI Engineer — I'm a developer exploring AI and learning how to use it in real applications.</em>
+  <a href="https://linkedin.com/in/jugal-lotwala/"><img src="https://img.shields.io/badge/LinkedIn-Jugal%20Lotwala-0B6E4F?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:jugallotwala@gmail.com"><img src="https://img.shields.io/badge/Mail-jugallotwala@gmail.com-B8962E?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </div>
 
 <br>
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'primaryColor':'#0b3d2e','primaryTextColor':'#d4af37','primaryBorderColor':'#2ecc71','lineColor':'#2ecc71','secondaryColor':'#145a32','tertiaryColor':'#010a05','fontFamily':'monospace'}}}%%
-mindmap
-  root((AI))
-    LLMs
-      Prompt Engineering
-      Structured Outputs
-      Tool Calling
-    RAG
-      Embeddings
-      Chunking
-      Retrieval
-      Vector Search
-    Applications
-      Chatbots
-      Document AI
-      AI Assistants
-      Automation
-```
+<!-- ───────────────────  CLOSING  ─────────────────── -->
+
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=4000&pause=1500&color=D4AF37&center=true&vCenter=true&width=520&lines=I+am+burdened+with+glorious+purpose.;Let's+build+something+worth+shipping." />
+</div>
 
 <br>
 
